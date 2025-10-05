@@ -1,0 +1,3 @@
+requests
+matplotlib
+psycopg2
